@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://beckerlastrelaureano.github.io/beckercenter/sitemap.xml
+Sitemap: https://bekcenter.com/sitemap.xml

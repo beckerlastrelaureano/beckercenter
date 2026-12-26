@@ -26,7 +26,6 @@ window.BECKER = {
   // Link de la demo de Gym App (botones "Probar demo")
   demoGymApp: 'https://gymapp-demo.vercel.app/',
 
-  // Dirección actual del sitio. Cuando tengas el dominio .com,
-  // hay que cambiarla acá y en las etiquetas <meta> de cada página.
-  sitio: 'https://beckerlastrelaureano.github.io/beckercenter'
+  // Dirección del sitio.
+  sitio: 'https://bekcenter.com'
 };

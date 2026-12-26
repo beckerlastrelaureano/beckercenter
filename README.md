@@ -2,7 +2,7 @@
 
 Sitio oficial de Bek Center: entrenamiento, BEK Books, BEK Design y Gym App.
 
-Sitio publicado: https://beckerlastrelaureano.github.io/beckercenter/
+Sitio publicado: https://bekcenter.com/
 
 ## Qué editar
 
