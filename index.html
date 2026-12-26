@@ -22,7 +22,9 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
 
+  <link rel="icon" href="img/favicon-192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/favicon-192.png">
 
   <!-- Detecta si el celular aguanta 3D (va primero) -->
   <script src="js/core/rendimiento.js?v=7"></script>
@@ -47,16 +49,36 @@
 
   <link rel="stylesheet" href="css/styles.css?v=22">
 
-  <!-- Datos para Google: quién sos -->
+  <!-- Datos para Google: la marca y quién sos -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Becker",
-    "jobTitle": "Profesor de Educación Física y entrenador",
-    "url": "https://bekcenter.com/",
-    "sameAs": ["https://www.instagram.com/beckercenter/"],
-    "brand": { "@type": "Brand", "name": "Bek Center", "slogan": "Tu cuerpo cambia. Vos también." }
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://bekcenter.com/#web",
+        "name": "Bek Center",
+        "alternateName": ["Bekcenter", "BEK", "bekcenter.com"],
+        "url": "https://bekcenter.com/",
+        "inLanguage": "es-AR",
+        "publisher": { "@id": "https://bekcenter.com/#marca" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://bekcenter.com/#marca",
+        "name": "Bek Center",
+        "alternateName": ["Bekcenter", "BEK"],
+        "slogan": "Tu cuerpo cambia. Vos también.",
+        "url": "https://bekcenter.com/",
+        "logo": "https://bekcenter.com/img/favicon-192.png",
+        "sameAs": ["https://www.instagram.com/beckercenter/"],
+        "founder": {
+          "@type": "Person",
+          "name": "Becker",
+          "jobTitle": "Profesor de Educación Física y entrenador"
+        }
+      }
+    ]
   }
   </script>
 </head>
@@ -342,7 +364,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© <span data-year></span> Bek Center</span>
+        <span>© <span data-year></span> Bek Center · bekcenter.com</span>
         <span>Tu cuerpo cambia. <b>Vos también.</b></span>
       </div>
     </div>
