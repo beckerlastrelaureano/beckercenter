@@ -1,5 +1,5 @@
 /* =========================================================
-   DESIGN.JS — vitrina de apps de Becker Design
+   DESIGN.JS — vitrina de apps de BEK Design
    Lee las apps de data/apps.json:
    - las apps con "destacada": true se muestran grandes arriba
    - el resto se muestra en tarjetas

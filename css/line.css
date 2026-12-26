@@ -1,5 +1,5 @@
 /* =========================================================
-   LINE.CSS — vidriera de Becker Line (muro iluminado).
+   LINE.CSS — vidriera de BEK Line (muro iluminado).
    Siempre oscura, también con el sitio en modo claro.
    ========================================================= */
 .bl {
@@ -127,7 +127,7 @@
 .bl .boton, .bl .talles button[aria-pressed="true"] { color: var(--bg); }
 .bl .boton:hover { color: var(--bg); }
 
-/* ----- Dentro de Becker Center: el muro va debajo de la portada ----- */
+/* ----- Dentro de Bek Center: el muro va debajo de la portada ----- */
 .bl .escena { padding-top: clamp(56px, 9vh, 110px); }
 /* Los nichos se encienden recién cuando el muro aparece en pantalla (data-reveal + main.js) */
 .muro[data-reveal] { opacity: 1; transform: none; }

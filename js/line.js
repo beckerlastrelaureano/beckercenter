@@ -1,5 +1,5 @@
 /* =========================================================
-   LINE.JS — vidriera de Becker Line
+   LINE.JS — vidriera de BEK Line
    Productos, precios y fotos: editá la lista PRODUCTOS de abajo.
    ========================================================= */
 (function () {
@@ -176,7 +176,7 @@ $("agregar").onclick = () => {
 function mensajeWhatsApp(items) {
   const lineas = items.map(({ p, i }) => `• ${i.cantidad} x ${p.nombre} (Talle ${i.talle}, ${colorDe(p, i).nombre}): ${pesos(p.precio * i.cantidad)}`);
   const total = items.reduce((s, { p, i }) => s + p.precio * i.cantidad, 0);
-  return `Hola! Quiero hacer este pedido de Becker Line:\n\n${lineas.join("\n")}\n\nTotal: ${pesos(total)}`;
+  return `Hola! Quiero hacer este pedido de BEK Line:\n\n${lineas.join("\n")}\n\nTotal: ${pesos(total)}`;
 }
 
 // Color elegido de cada ítem del pedido (los pedidos viejos no lo guardaban: va el primero).

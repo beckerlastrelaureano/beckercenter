@@ -1,6 +1,6 @@
-# Becker Center
+# Bek Center
 
-Sitio oficial de Becker Center: entrenamiento, Becker Books, Becker Design y Gym App.
+Sitio oficial de Bek Center: entrenamiento, BEK Books, BEK Design y Gym App.
 
 Sitio publicado: https://beckerlastrelaureano.github.io/beckercenter/
 
@@ -10,7 +10,7 @@ Sitio publicado: https://beckerlastrelaureano.github.io/beckercenter/
 |---|---|
 | WhatsApp, Instagram, precio de Gym App | `js/config.js` |
 | Libros, precios, stock | `data/books.json` |
-| Apps de Becker Design | `data/apps.json` |
+| Apps de BEK Design | `data/apps.json` |
 | Textos de cada página | `index.html`, `books.html`, `design.html`, `gym-app.html` (buscá `TEXTO EDITABLE`) |
 | Colores y fuentes | `css/styles.css`, sección 1 |
 

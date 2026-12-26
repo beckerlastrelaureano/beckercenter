@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <title>Diagnóstico | Becker Center</title>
+  <title>Diagnóstico | Bek Center</title>
   <!-- Página interna: muestra por qué un celular ve o no ve el 3D. No se enlaza desde el sitio. -->
   <script src="js/core/rendimiento.js?v=7"></script>
   <style>
@@ -38,7 +38,7 @@
       try { const c = document.createElement('canvas'); webgl = !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) {}
       let sw = 0;
       // Solo cuenta copias de este sitio (no las de otras apps como gymtracker)
-      try { sw = (await navigator.serviceWorker.getRegistrations()).filter(r => r.scope.includes('/beckercenter/')).length; } catch (e) {}
+      try { sw = (await navigator.serviceWorker.getRegistrations()).filter(r => (r.scope.includes('/beckercenter/') || location.hostname === 'bekcenter.com')).length; } catch (e) {}
       let version = '?';
       try {
         const html = await (await fetch('index.html?nocache=' + Date.now(), { cache: 'no-store' })).text();

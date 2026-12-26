@@ -66,7 +66,7 @@
     },
     {
       "id": "becker-coach",
-      "nombre": "Becker Coach",
+      "nombre": "BEK Coach",
       "subtitulo": "Para entrenadores",
       "estado": "proximamente",
       "destacada": false,
@@ -80,7 +80,7 @@
       "capturas": [],
       "probar": "",
       "pagina": "",
-      "mensaje": "Hola Becker, quiero que me avises cuando salga Becker Coach."
+      "mensaje": "Hola Becker, quiero que me avises cuando salga BEK Coach."
     }
   ]
 }

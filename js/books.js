@@ -1,5 +1,5 @@
 /* =========================================================
-   BOOKS.JS — catálogo de Becker Books
+   BOOKS.JS — catálogo de BEK Books
    Lee los libros de data/books.json y arma:
    - las tarjetas
    - los combos en oferta (3 libros a un precio)
@@ -97,7 +97,7 @@
       </div>`).join('') : '<p class="sheet-empty">Tu pedido está vacío. Agregá libros desde el catálogo.</p>';
 
     // Mensaje que llega a tu WhatsApp con el detalle del pedido
-    const msg = ['Hola Becker, quiero hacer este pedido en Becker Books:', '',
+    const msg = ['Hola Becker, quiero hacer este pedido en BEK Books:', '',
       ...lineas.map(({ libro, q }) => `• ${q} x ${libro.titulo}${libro.autor ? ' (' + libro.autor + ')' : ''}: ${precio(libro.precio * q)}`),
       '', 'Total: ' + precio(total)].join('\n');
     const send = $('[data-cart-send]');

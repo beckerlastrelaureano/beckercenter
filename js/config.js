@@ -1,5 +1,5 @@
 /* =========================================================
-   CONFIGURACIÓN GENERAL DE BECKER CENTER
+   CONFIGURACIÓN GENERAL DE BEK CENTER
    ---------------------------------------------------------
    Este es el archivo que más vas a editar.
    Cambiá solo lo que está entre comillas '...'.

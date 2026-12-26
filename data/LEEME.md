@@ -59,7 +59,7 @@ Agregala a la lista `categorias` (arriba del archivo) y usá el mismo nombre en 
 
 ---
 
-# Cómo editar las apps (Becker Design)
+# Cómo editar las apps (BEK Design)
 
 Las apps están en `apps.json`. Mismas reglas de comillas y comas que los libros.
 
